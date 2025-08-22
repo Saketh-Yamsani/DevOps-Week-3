@@ -1,0 +1,25 @@
+### Get all books
+GET http://localhost:5000/books
+
+### Get book by id
+GET http://localhost:5000/books/1
+
+### Add new book
+POST http://localhost:5000/books
+Content-Type: application/json
+
+{
+  "title": "New Book",
+  "author": "New Author"
+}
+
+### Update book
+PATCH http://localhost:5000/books/1
+Content-Type: application/json
+
+{
+  "title": "Updated Book One"
+}
+
+### Delete book
+DELETE http://localhost:5000/books/3
